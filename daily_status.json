@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-28T17:50:04Z",
+ "ran_at": "2026-11-29T15:53:55Z",
  "ok": false,
  "steps": {
   "wallets": {
@@ -17,7 +17,7 @@
   "model": "claude-opus-5-5",
   "before": 5,
   "after": 5,
-  "added": 1,
-  "removed": 1
+  "added": 0,
+  "removed": 0
  }
 }
