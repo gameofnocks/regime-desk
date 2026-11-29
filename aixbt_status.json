@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T08:44:11Z",
+ "ran_at": "2026-11-29T21:17:25Z",
  "key_present": true,
  "calls": {
   "aixbt_topics": {
@@ -8,7 +8,7 @@
     "data",
     "status"
    ],
-   "count": 21,
+   "count": 25,
    "data_keys": [
     "completedAt",
     "latestEvidenceAt",
@@ -99,15 +99,10 @@
     "updatedAt",
     "xHandle"
    ],
-   "tokens_fields": [
-    "address",
-    "chain",
-    "source"
-   ],
+   "tokens_type": "list",
    "coingeckoData_fields": [
     "apiId",
     "categories",
-    "contractAddress",
     "description",
     "slug",
     "symbol"
@@ -139,7 +134,6 @@
     "headline",
     "id",
     "observationCount",
-    "officialSourceUrl",
     "projectId",
     "projectName",
     "referencesMetrics",
