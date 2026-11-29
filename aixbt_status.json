@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-28T20:54:31Z",
+ "ran_at": "2026-11-29T08:44:11Z",
  "key_present": true,
  "calls": {
   "aixbt_topics": {
@@ -8,7 +8,7 @@
     "data",
     "status"
    ],
-   "count": 25,
+   "count": 21,
    "data_keys": [
     "completedAt",
     "latestEvidenceAt",
@@ -139,6 +139,7 @@
     "headline",
     "id",
     "observationCount",
+    "officialSourceUrl",
     "projectId",
     "projectName",
     "referencesMetrics",
