@@ -11,6 +11,7 @@ Each .bin is locked with a fresh AES-256-GCM key, and that key is locked with th
 So this script needs no secret at all: it can lock, and only the owner's browser can open.
 
 Usage: python3 build_site.py <page.html> <data dir> <site_pub.pem> <out dir> [shell.html] [d3.min.js]
+       python3 build_site.py --app <page.html> <site_pub.pem> <out dir>      (the page only)
 """
 import base64, gzip, json, os, sys, time, urllib.request, urllib.error
 from cryptography.hazmat.primitives import hashes, serialization
@@ -27,7 +28,6 @@ TICKER = ["bitcoin", "ethereum", "solana", "hyperliquid", "binancecoin", "arbitr
 
 # wording that only makes sense inside Claude, and what the standalone copy says instead
 SWAPS = [
-    ("Prices, your book and AIXBT load live each time you open the page.", "Prices and your book load live each time you open the page. AIXBT narratives are a snapshot from the last update."),
     ("To keep this arrangement for good, say “save layout” to Claude while this page is open. Layout code:", "Your arrangement is saved on this device. Layout code:"),
     ("Your arrangement holds while the page is open. To make it the one the page always opens with, say “save layout” to Claude with the page open; Reset layout returns to it.",
      "Your arrangement is saved on this device. Reset layout returns to the default."),
@@ -82,16 +82,6 @@ def seal(pub, obj):
     return len(locked).to_bytes(2, "big") + locked + nonce + body
 
 
-def topics():
-    """AIXBT's topic list is public. Reshaped to what the page's loader expects from the connector."""
-    d = get("https://api.aixbt.tech/v2/topics")["data"]
-    return {"data": [{"id": t["id"], "rank": t["rank"], "name": t["name"], "summary": t.get("summary"), "trend": t.get("score"),
-                      "postCount": t.get("tweetCount"), "authorCount": t.get("authorCount"), "lastSeenAt": t.get("lastSeenAt"),
-                      "clusters": [{"cluster": {"id": c["id"], "name": c["name"]}, "share": c["share"]} for c in t.get("clusters") or []]}
-                     for t in d["topics"]],
-            "meta": {"snapshot": {"completedAt": d.get("completedAt")}}}
-
-
 def build_data(data_dir, key_path, out):
     """Only the data half: data.bin and build.json. The daily job uses this; the page (app.bin) is left as it is."""
     key = serialization.load_pem_public_key(open(key_path, "rb").read())
@@ -105,28 +95,38 @@ def build_data(data_dir, key_path, out):
         files["outlook"] = {"json": json.load(open(p))}
     built = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     snap = snapshots()
-    try:
-        snap["aixbt_topics"] = topics()
-    except Exception as e:
-        print("snapshot topics", e)
     open(os.path.join(out, "data.bin"), "wb").write(seal(key, {"files": files, "snap": snap, "built": built}))
     json.dump({"built": built}, open(os.path.join(out, "build.json"), "w"))
     return built, sorted(files), sorted(snap)
 
 
+def swapped(page):
+    for a, b in SWAPS:
+        if a in page:
+            page = page.replace(a, b)
+        else:
+            print("wording not found, left as is:", a[:50])
+    return page
+
+
+def build_app(page_path, key_path, out):
+    """Only the page half: app.bin. For a change to the page itself; the data files are left as they are."""
+    key = serialization.load_pem_public_key(open(key_path, "rb").read())
+    built = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    open(os.path.join(out, "app.bin"), "wb").write(seal(key, {"page": swapped(open(page_path).read()), "built": built}))
+    print("page built", built, os.path.getsize(os.path.join(out, "app.bin")))
+
+
 def main():
+    if sys.argv[1] == "--app":
+        return build_app(*sys.argv[2:5])
     page_path, data_dir, key_path, out = sys.argv[1:5]
     here = os.path.dirname(os.path.abspath(__file__))
     shell = sys.argv[5] if len(sys.argv) > 5 else os.path.join(here, "shell.html")
     d3 = sys.argv[6] if len(sys.argv) > 6 else os.path.join(here, "d3.min.js")
     key = serialization.load_pem_public_key(open(key_path, "rb").read())
     os.makedirs(out, exist_ok=True)
-    page = open(page_path).read()
-    for a, b in SWAPS:
-        if a in page:
-            page = page.replace(a, b)
-        else:
-            print("wording not found, left as is:", a[:50])
+    page = swapped(open(page_path).read())
     files = {}
     for f in FILES:
         p = os.path.join(data_dir, f + ".csv")
@@ -140,10 +140,6 @@ def main():
     built = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     open(os.path.join(out, "app.bin"), "wb").write(seal(key, {"page": page, "built": built}))
     snap = snapshots()
-    try:
-        snap["aixbt_topics"] = topics()
-    except Exception as e:
-        print("snapshot topics", e)
     open(os.path.join(out, "data.bin"), "wb").write(seal(key, {"files": files, "snap": snap, "built": built}))
     for src, name in ((shell, "index.html"), (d3, "d3.min.js")):
         text, dst = open(src).read(), os.path.join(out, name)     # read first: the out folder can be the folder the file already lives in

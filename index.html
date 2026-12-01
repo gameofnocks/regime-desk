@@ -96,9 +96,8 @@
   async function unlock(raw) {
     const priv = await crypto.subtle.importKey('pkcs8', raw, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
     const more = (name) => open(name, priv, true).catch(() => null);   // parts that other jobs refresh on their own clock
-    const [app, data, extra, flows, nansen] = await Promise.all([open('app.bin', priv), open('data.bin', priv), more('aixbt.bin'), more('flows.bin'), more('nansen.bin')]);
+    const [app, data, flows, nansen] = await Promise.all([open('app.bin', priv), open('data.bin', priv), more('flows.bin'), more('nansen.bin')]);
     data.files = data.files || {}; data.snap = data.snap || {};
-    if (extra && extra.snap) { Object.assign(data.snap, extra.snap); data.aixbt_built = extra.built; }
     [flows, nansen].forEach((x) => { if (x) { Object.assign(data.files, x.files || {}); Object.assign(data.snap, x.snap || {}); } });
     start(app, data, () => Promise.all([more('flows.bin'), more('nansen.bin')]));
   }
@@ -146,7 +145,7 @@
         else {
           const a = answerFor(id);
           if (a === null) r = { status: 'loading', data: null };
-          else if (a === undefined) r = /^(aixbt|nansen)_/.test(id) ? { status: 'loading', data: null } : { status: 'error', data: null, message: 'Not part of the standalone copy' };   // AIXBT parts without data show a dash
+          else if (a === undefined) r = /^nansen_/.test(id) ? { status: 'loading', data: null } : { status: 'error', data: null, message: 'Not part of the standalone copy' };   // Nansen parts without data show a dash
           else { const out = loaders[id] ? loaders[id]({ answer: a, args: params }) : a; r = { status: 'ok', data: out.rows || out.data || out }; }
         }
       } catch (e) { r = { status: 'error', data: null, message: String(e && e.message || e) }; }
@@ -204,8 +203,6 @@
     $('built').textContent = 'data ' + new Date(bundle.built).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
     $('bar').hidden = false;
     Object.keys(draws).forEach(run);
-    // AIXBT narratives need an account key, so on a first visit that module starts hidden (Modules brings it back)
-    if (fresh && !SNAP.aixbt_topics) { const x = document.querySelector('[data-hide="m-talk"]'); if (x) x.click(); }
     livePrices(); setInterval(() => { if (!document.hidden) livePrices(); }, 180000);
     // money flows are rebuilt every hour, so an open page picks the new file up without a reload
     if (again) setInterval(async () => { if (document.hidden) return;
