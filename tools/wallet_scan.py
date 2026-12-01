@@ -16,6 +16,7 @@ Rules
     a wallet, so there the scan checks the tokens on the book plus the WATCH list below on every run. A token on
     that list comes back onto the book by itself when it is in a wallet again and worth at least MIN_NEW_USD.
     A token that is on neither is added by hand once, and to WATCH, and is tracked from then on.
+  A dollar-pegged token (USDC) worth less than DUST_USD is left off the book, and taken off when it falls that low.
   If a chain cannot be read, its tokens are left exactly as they were.
 """
 import csv, json, os, sys, time, urllib.error, urllib.request
@@ -25,6 +26,15 @@ RPC = {"base": "https://mainnet.base.org", "robinhood": "https://rpc.mainnet.cha
 SOL_PROGRAMS = ["TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA", "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"]
 CHAIN_NAME = {"robinhood": "Robinhood Chain", "base": "Base", "solana": "Solana", "ethereum": "Ethereum"}
 MIN_NEW_USD = 250
+DUST_USD = 10       # a dollar-pegged token worth less than this is left off the book
+# Dollar-pegged tokens, by contract. Their value is known without asking for a price.
+PEG = {"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1.0, "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 1.0,
+       "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1.0}
+SHORT = {"ethereum": "ETH", "base": "BASE", "robinhood": "RH", "solana": "SOL"}
+
+
+def peg(address):
+    return PEG.get(address) or PEG.get(address.lower())
 # Tokens the owner has held before. Checked in every wallet on every run, whether or not they are on the book.
 WATCH = [
     {"symbol": "UBIK", "name": "ubik", "cg_id": "ubik", "chain": "robinhood", "address": "0x812486EAea648819853F8E372dc9f1516C7868Bd"},
@@ -122,6 +132,8 @@ def main(holdings_path, wallets_path, out):
                 found = None
         except Exception as e:
             rep["errors"].append(f"{h['symbol']}: {str(e)[:100]}"); new_book.append(h); continue
+        if found and h.get("source") == "wallets" and peg(h["address"]) and found * peg(h["address"]) < DUST_USD:
+            rep["removed"].append({"symbol": h["symbol"], "was": was}); continue
         if found:
             units = round(found, 6)
             if abs(units - was) > max(1e-6, abs(was) * 1e-9):
@@ -139,8 +151,9 @@ def main(holdings_path, wallets_path, out):
         except Exception as e:
             info = {}; rep["errors"].append("prices for new tokens: " + str(e)[:100])
         for m in fresh:
-            if m in info and sol_bal[m] * info[m][1] >= MIN_NEW_USD:
+            if m in info and sol_bal[m] * (peg(m) or info[m][1]) >= MIN_NEW_USD:
                 _, price, sym, name = info[m]
+                price = peg(m) or price
                 sym = sym.upper()
                 if any(h["symbol"] == sym for h in new_book):
                     sym = sym + "-SOL"
@@ -155,15 +168,17 @@ def main(holdings_path, wallets_path, out):
                 found = evm_balance(t["chain"], t["address"], evm)
                 if not found:
                     continue
-                try:
-                    price = evm_price(t["chain"], t["address"])
-                except Exception:
-                    price = None
+                price = peg(t["address"])
+                if price is None:
+                    try:
+                        price = evm_price(t["chain"], t["address"])
+                    except Exception:
+                        price = None
                 if price is not None and found * price < MIN_NEW_USD:
                     continue
                 units = round(found, 6); sym = t["symbol"]
                 if any(h["symbol"] == sym for h in new_book):
-                    sym = sym + "-" + t["chain"][:4].upper()
+                    sym = sym + "-" + SHORT.get(t["chain"], t["chain"][:4].upper())
                 new_book.append(dict(t, symbol=sym, units=int(units) if units == int(units) else units, source="wallets"))
                 rep["added"].append({"symbol": sym, "units": units, "value_usd": round(found * price) if price is not None else None})
             except Exception as e:
