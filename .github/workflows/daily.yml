@@ -13,6 +13,8 @@ on:
     branches: [main]
     paths:
       - "tools/daily_run.py"
+      - "tools/collector.py"
+      - "tools/wallet_scan.py"
       - ".github/workflows/daily.yml"
       - "desk_private.bin"
 

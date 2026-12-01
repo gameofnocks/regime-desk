@@ -56,8 +56,12 @@ def hl(body):
 
 # ---------- raw series ----------
 
+FRED_UA = {"User-Agent": "curl/8.5.0", "Accept": "*/*"}   # since late November 2026 FRED drops connections from other client names
+
+
 def fred(series, start="2015-01-01"):
-    txt = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={start}", raw=True)
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={start}"
+    txt = _fetch(urllib.request.Request(url, headers=FRED_UA)).decode()
     df = pd.read_csv(io.StringIO(txt))
     df.columns = ["date", "v"]
     df["date"] = pd.to_datetime(df["date"])
