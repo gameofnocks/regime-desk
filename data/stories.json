@@ -4,7 +4,7 @@
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "24/7 Wall St. reports bitcoin fell 10% on Thu and touched $50,001 early Fri, its lowest since August 2024; CoinDesk reports nothing made public shows Bitcoin's security has been broken, and that Satoshi-era coins moved after the alert. The joint NSA, CISA and cyber office statement still names no company or algorithm, according to CoinDesk and IBTimes, and which cryptographic systems are affected is still open.",
+  "status": "Yahoo Finance reports bitcoin fell below $41,000 early Sat, its lowest since January 2024, after Martin Shkreli posted an unverified claim about OpenAI that OpenAI's Mark Chen and Dan Roberts denied, according to The Decoder and Yahoo Finance; IBTimes reports Solana, XRP and most major tokens fell more than 10%. The NSA says there is no immediate, widespread threat, Yahoo Finance reports Gemini's Cameron Winklevoss said the curve under suspicion is not the one Bitcoin uses, and which cryptographic systems are affected has still not been made public.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -12,14 +12,29 @@
   "bench_label": "Nasdaq 100",
   "next_date": "",
   "next_label": "",
-  "sources": "CoinDesk, 24/7 Wall St., Yahoo Finance, IBTimes, Forbes, Fortune, Reuters, CNBC"
+  "sources": "Yahoo Finance, CoinDesk, Fox Business, Fortune, Al Jazeera, IBTimes, ABC News, The Decoder, Wall Street Journal"
+ },
+ {
+  "id": "nvda-huang",
+  "title": "Nvidia delays 10-Q as Huang probes continue",
+  "since": "2026-11-06T21:00:00Z",
+  "since_label": "Fri 6 Nov close, the last price before the weekend reports",
+  "status": "Reuters and Benzinga report Nvidia missed its 10-Q deadline after Semafor reported the delay, and Nvidia told the SEC it found material weaknesses in its internal financial controls; the stock fell 7.8% to $138.81 on Fri and slid further after hours, according to Yahoo Finance. The automatic extension sets a new filing deadline of 9 Dec, CNBC reports senators see their inquiry as just beginning, and the board's investigation and Lutnick's 17 Dec testimony are still open.",
+  "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
+  "asset": "xyz:NVDA",
+  "asset_label": "Nvidia",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "next_date": "2026-12-09",
+  "next_label": "Extended 10-Q deadline; Senate records confirmation 10 Dec, Lutnick testifies 17 Dec",
+  "sources": "Reuters, Semafor, Benzinga, Yahoo Finance, CNBC, CBS News, CBC, Al Jazeera, Seeking Alpha, Barron's"
  },
  {
   "id": "openai-revenue",
   "title": "OpenAI revenue stalls below target, AI chips slide",
   "since": "2026-12-03T21:00:00Z",
   "since_label": "Thu 3 Dec close, before the WSJ report",
-  "status": "The Wall Street Journal reports OpenAI ended November at about $50 billion in annualized revenue, flat since September and nearly 20% below its internal target; Proactive Investors reports Reuters could not independently verify the figures and OpenAI did not immediately comment. Yahoo Finance reports Nvidia, AMD and Micron fell more than 5% on Fri morning and Anthropic also declined, while Investing.com reports AI chip stocks fell globally.",
+  "status": "The Wall Street Journal reports OpenAI ended November at about $50 billion in annualized revenue, flat for two months and nearly 20% below its internal target; OpenAI told Bloomberg its enterprise run rate doubled in Q3, per TradingView. Yahoo Finance reports Nvidia and AMD fell more than 7% on Fri, Forbes reports SoftBank closed down 7% and the Kospi fell about 5%, and Investing.com cites the Financial Times that OpenAI cut its fundraising target, with that funding round still open.",
   "why": "OpenAI is the biggest buyer of AI computing, so doubts about its revenue hit chipmakers and the Nasdaq, which alts track.",
   "asset": "",
   "asset_label": "",
@@ -27,29 +42,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "",
   "next_label": "",
-  "sources": "Wall Street Journal, Yahoo Finance, Investing.com, Proactive Investors, TipRanks, BeInCrypto, CNBC"
- },
- {
-  "id": "nvda-huang",
-  "title": "Huang reinstated as Nvidia CEO, probes continue",
-  "since": "2026-11-06T21:00:00Z",
-  "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "CNBC, NPR and CBS News report Huang faced bipartisan questioning at the public Senate Banking hearing on Thu 3 Dec, where CBC reports he said Nvidia chips were being smuggled into China inside computers; Investinglive reports Chair Tim Scott told Nvidia to preserve records back to January 2023 and confirm by 10 Dec, and HNGN reports senators are weighing subpoenas for the full board. HNGN reports Nvidia closed about 1% lower on Thu and fell more than 4% before Fri's open, CNBC reports Commerce Secretary Lutnick will testify on 17 Dec, and the board's investigation is still open.",
-  "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
-  "asset": "xyz:NVDA",
-  "asset_label": "Nvidia",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-10",
-  "next_label": "Nvidia records confirmation due to Senate Banking; Lutnick testifies 17 Dec",
-  "sources": "CNBC, NPR, CBS News, NBC News, CBC, Yahoo Finance, Investing.com, City AM, HNGN, Investinglive"
+  "sources": "Wall Street Journal, Bloomberg, Financial Times, Yahoo Finance, Forbes, Fortune, Investing.com, TradingView, Seeking Alpha"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Stock Analysis and Benzinga report ANT closed up 8.28% at a record $121.04 on Thu 3 Dec, and Benzinga reports it became the 10th-largest US company by market value. Yahoo Finance reports ANT is set to join the Nasdaq-100 before the open on 21 Dec and fell on Fri after the OpenAI revenue report; a lock-up release is flagged for 15 Dec.",
+  "status": "Stocktwits and Stock Analysis report ANT closed up 4.1% at $126 on Fri, a market value of about $1.7 trillion, after Nasdaq confirmed it joins the Nasdaq-100 before the open on 21 Dec. Stockcircle cites Bloomberg that insiders can sell up to 303 million shares from 15 Dec, and Tickeron reports the European Commission is said to be preparing formal proceedings against Anthropic and OpenAI, which has not been confirmed.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -57,14 +57,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-15",
   "next_label": "Lock-up release; Nasdaq-100 entry 21 Dec",
-  "sources": "Stock Analysis, Benzinga, Yahoo Finance, CNBC, Investing.com, TradingView"
+  "sources": "Stock Analysis, Stocktwits, Yahoo Finance, Bloomberg, Wall Street Journal, Benzinga, Tickeron"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "CBS News and The National report Iran's Revolutionary Guards said another tanker hit a mine and caught fire in the Strait of Hormuz on Thu, after two strikes claimed on Wed. The National reports Brent is on track for a weekly decline as rising US supply offsets the disruption, OilPrice reported Brent near $94.72 on Thu, and no breakthrough in US-Iran talks has been reported.",
+  "status": "Iran's Revolutionary Guards said three more tankers hit mines in the Strait of Hormuz since Thu night but named no vessels, and Reuters and AP could not verify the claims, per 3news and FinScans. FinScans reports Brent fell 2.38% to $90.73 on Fri, Vortexa data show Gulf loadings above 80% of pre-war levels in November, and no breakthrough in US-Iran talks has been reported.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -77,6 +77,6 @@
   },
   "next_date": "",
   "next_label": "",
-  "sources": "CBS News, The National, OilPrice, FinanceFeeds, Reuters"
+  "sources": "Reuters, AP, 3news, FinScans, Stock Analysis, CBS News, The National"
  }
 ]
