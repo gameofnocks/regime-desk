@@ -1,10 +1,25 @@
 [
  {
+  "id": "nvda-huang",
+  "title": "Nvidia delays 10-Q as Huang probes continue",
+  "since": "2026-11-06T21:00:00Z",
+  "since_label": "Fri 6 Nov close, the last price before the weekend reports",
+  "status": "Forbes cites CBS News that the FBI has opened a criminal investigation into the former Megaspeed executive at the center of the board probe, and Mediaite reports Nvidia fell about 7% at Monday's open after Quartz reported a 7.8% drop on 4 Dec. Crypto Briefing reports the 10-Q is due by 9 Dec, and Quartz cites the Wall Street Journal that Huang meets the House Intelligence Committee behind closed doors on Thu; the board probe and Senate inquiry are still open.",
+  "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
+  "asset": "xyz:NVDA",
+  "asset_label": "Nvidia",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "next_date": "2026-12-09",
+  "next_label": "Extended 10-Q deadline; closed House Intelligence session 10 Dec",
+  "sources": "Forbes, CBS News, Mediaite, Quartz, Wall Street Journal, Crypto Briefing, Motley Fool, TipRanks, Bloomberg"
+ },
+ {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "CoinDesk and Bitcoin Magazine report Anthropic and OpenAI said in a joint statement on Sat that the weaknesses their models found in some internet cryptography are not an immediate threat and do not affect NIST's post-quantum standards; Longbridge reports bitcoin rose 8.3% to $47,247 on Sun, after CNBC reported a Sat low near $40,907. The labs say they will not publish the findings or name the affected systems, and CoinDesk reports Bitcoin Core developers have promised quantum fix proposals by the end of January 2027.",
+  "status": "CNBC reports bitcoin climbed back above $48,000 after Anthropic and OpenAI said the cryptography weaknesses their models found are not an immediate threat, and Fortune ties Monday's gain to a security push backed by BlackRock and Fidelity. CNBC cites Reuters that the NSA is weighing sweeping limits on AI cryptography research by AI companies, and the Bitcoin Core quantum fix proposals CoinDesk reported for the end of January are still pending.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -12,44 +27,29 @@
   "bench_label": "Nasdaq 100",
   "next_date": "",
   "next_label": "",
-  "sources": "CoinDesk, CNBC, Bitcoin Magazine, Longbridge, Fox Business, Euronews, The Block, Reuters"
- },
- {
-  "id": "nvda-huang",
-  "title": "Nvidia delays 10-Q as Huang probes continue",
-  "since": "2026-11-06T21:00:00Z",
-  "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "CBS News and Seoul Economic Daily report Nvidia's late-filing notice ties material weaknesses in its internal controls to board probes of Huang and former executive Ajay Puri; BigGo Finance reports Nvidia says previously issued results were not misstated, and Gizmodo reports the stock was down about 11% after hours on Fri. The Motley Fool reports Nvidia expects to file the 10-Q by Wed 9 Dec, and the board probe and Senate inquiry are still open.",
-  "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
-  "asset": "xyz:NVDA",
-  "asset_label": "Nvidia",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-09",
-  "next_label": "Extended 10-Q deadline; Senate records confirmation 10 Dec, Lutnick testifies 17 Dec",
-  "sources": "CBS News, Seoul Economic Daily, Motley Fool, Gizmodo, BigGo Finance, Semafor, Reuters, CNBC"
+  "sources": "CNBC, Reuters, Fortune, Bitcoin Magazine, CoinDesk, Yahoo Finance, Crypto Briefing"
  },
  {
   "id": "openai-revenue",
   "title": "OpenAI revenue stalls below target, AI chips slide",
   "since": "2026-12-03T21:00:00Z",
   "since_label": "Thu 3 Dec close, before the WSJ report",
-  "status": "The Wall Street Journal reports OpenAI ended November at about $50 billion in annualized revenue, flat for two months and nearly 20% below its internal target; CNBC cites the Financial Times that OpenAI cut its fundraising target to up to $20 billion at a $1.25 trillion valuation. Yahoo Finance reports Nvidia fell 7.81% and Broadcom and AMD about 8% each on Fri; Broadcom, which co-develops OpenAI's custom chips, reports on 9 Dec, and the funding round is still open.",
+  "status": "The Wall Street Journal reports OpenAI's annualized revenue was flat at about $50 billion at the end of November, nearly 20% below its internal target, and The Inference reports OpenAI has secured only $11 billion of a funding round it already cut to $20 billion. TIKR reports Broadcom fell about 6% with chip stocks on Mon; Broadcom reports on 9 Dec, the same day as the Fed decision, and the funding round is still open.",
   "why": "OpenAI is the biggest buyer of AI computing, so doubts about its revenue hit chipmakers and the Nasdaq, which alts track.",
   "asset": "",
   "asset_label": "",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-09",
-  "next_label": "Broadcom earnings, a read on OpenAI chip demand",
-  "sources": "Wall Street Journal, Financial Times, CNBC, Yahoo Finance, Bloomberg, BigGo Finance"
+  "next_label": "Broadcom earnings, a read on OpenAI chip demand; Fed decision the same day",
+  "sources": "Wall Street Journal, Financial Times, The Inference, TIKR, AOL, Yahoo Finance, CNBC"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Stocktwits reports ANT dipped in overnight trading after the OpenAI revenue report, and 24/7 Wall St. cites J.P. Morgan estimating index funds must buy about $12.7 billion of the stock ahead of its Nasdaq-100 entry before the open on 21 Dec. Nasdaq.com reports ANT joins Russell indexes after the close on 11 Dec and its IPO banks are expected to start publishing research on 14 Dec, ahead of the 15 Dec lock-up release of up to 303 million shares.",
+  "status": "Fox Business and AFP report CEO Dario Amodei said late Sun he would back a truly global, verifiable AI pause that includes China, though he called the odds very low; Yahoo Finance shows ANT down about 7.9% on Mon, and TIKR blames the chip sell-off as much as the comments. Yahoo Finance and Nasdaq.com flag a lock-up release of up to 303 million shares on 15 Dec, after the Russell index add after the 11 Dec close and ahead of Nasdaq-100 entry on 21 Dec.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -57,14 +57,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-11",
   "next_label": "Russell index add after close; research 14 Dec, lock-up 15 Dec, Nasdaq-100 entry 21 Dec",
-  "sources": "Stocktwits, TradingView, Yahoo Finance, 24/7 Wall St., Nasdaq.com, Admiral Markets, Bloomberg"
+  "sources": "Yahoo Finance, Fox Business, AFP, TIKR, Nasdaq.com, 24/7 Wall St., Bloomberg"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Iran's Revolutionary Guards said on Sat that five tankers caught fire after explosions on a route Tehran deems off limits, without naming them, and AP and The Times of Israel report the cause is unclear; OilPrice notes a US official told ABC News that Iran's similar claims on Tue were false. CBS News reports Iran says the strait stays closed until its conditions are met, and Iran's foreign minister met his Saudi counterpart in Doha with no breakthrough reported.",
+  "status": "Reuters and AFP report Iran's Revolutionary Guards and army said on Mon that four tankers hit mines and caught fire in the Strait of Hormuz, after Iran claimed two more on Sun; no vessels were named and the claims are not independently confirmed. AFP notes the US military recently said it had cleared mines from the main routes, and the US blockade of Iranian ports continues with no deal reported.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -77,6 +77,6 @@
   },
   "next_date": "",
   "next_label": "",
-  "sources": "AP, The Times of Israel, CBS News, OilPrice, ABC News, Business Standard, DW"
+  "sources": "Reuters, AFP, Arab News, ABC News, CBS News, OilPrice"
  }
 ]
