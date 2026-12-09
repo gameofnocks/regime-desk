@@ -4,22 +4,22 @@
   "title": "Nvidia delays 10-Q as Huang probes continue",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Decrypt reports Nvidia fell 6.5% to $129.84 on Mon, and Nikkei Asia puts the intraday drop at as much as 8.8% after the filing delay and a reported federal investigation; Yahoo Finance reports a shareholder has sued the board in Delaware for reinstating Huang before the outside probe ended. TheStreet reports Citi cut its target over governance and expects the 10-Q by 9 Dec, the day before Huang's closed House Intelligence session; the board probe and export-control review are still open.",
+  "status": "CNBC and Quartz report that Nvidia's 10-Q, delayed by the board probe of Huang and by material weaknesses in internal controls, was due by Wed 9 Dec, and CNBC reports the probe now also covers a former sales chief's ties to Supermicro. Schwab says markets were watching that deadline, and the coverage reviewed does not yet confirm the filing; the board probe, the export-control review and Huang's closed House Intelligence session are still open.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-09",
-  "next_label": "Extended 10-Q deadline; closed House Intelligence session 10 Dec",
-  "sources": "Decrypt, Nikkei Asia, Yahoo Finance, TheStreet, The Inference, Bloomberg, Forbes, CBS News"
+  "next_date": "2026-12-10",
+  "next_label": "Closed House Intelligence session; 10-Q extension ran to 9 Dec",
+  "sources": "CNBC, Quartz, Motley Fool, TipRanks, Schwab, Yahoo Finance, Bloomberg"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "Fortune puts bitcoin at about $47,400 on Tue morning, still more than 20% lower on the week according to CoinGecko, after CBS News reported a two-year low following the NSA warning. CNBC cites Reuters that the NSA is weighing limits on AI cryptography research, CoinDesk reports the NSA has not said which cryptography is affected, and the Bitcoin Core quantum fix proposals expected by the end of January are still pending.",
+  "status": "Yahoo Finance reports bitcoin climbed back above $50,000 on Wed, about 21.6% above a weekend low near $40,800, and CoinDesk reports it held around $50,000 after the Fed's rate hike. CoinDesk notes the NSA has not said which systems are at risk, and the Bitcoin Core quantum fix proposals expected by the end of January are still pending.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -27,29 +27,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "",
   "next_label": "",
-  "sources": "Fortune, CBS News, CNBC, Reuters, CoinDesk, NBC News, Decrypt, Crypto Briefing"
- },
- {
-  "id": "openai-revenue",
-  "title": "OpenAI revenue stalls below target, AI chips slide",
-  "since": "2026-12-03T21:00:00Z",
-  "since_label": "Thu 3 Dec close, before the WSJ report",
-  "status": "FX Leaders reports Broadcom has slid toward $300 ahead of its results after the Wall Street Journal reported OpenAI's annualized revenue was flat at about $50 billion, nearly 20% below its internal target. Broadcom reports after the close on 9 Dec with AI chip revenue guided to $21.7 billion, the same day as the Fed decision, and OpenAI's funding round is still open.",
-  "why": "OpenAI is the biggest buyer of AI computing, so doubts about its revenue hit chipmakers and the Nasdaq, which alts track.",
-  "asset": "",
-  "asset_label": "",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-09",
-  "next_label": "Broadcom earnings after the close, a read on OpenAI chip demand; Fed decision the same day",
-  "sources": "Wall Street Journal, FX Leaders, Yahoo Finance, Unusual Whales, The Inference, AOL, Kalkine"
+  "sources": "Yahoo Finance, CoinDesk, Fox Business, Al Jazeera, CNBC, Reuters, Fortune, CoinCodex"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Reuters reports financial officers from five states sent letters on Mon asking Nasdaq and FTSE Russell to delay adding Anthropic to their indexes, citing SpaceX's swings; both declined to comment to Reuters. Morningstar shows ANT closed down 8.2% at $115.68 on Mon and Yahoo Finance shows it slightly lower on Tue; the Russell add after the 11 Dec close, the 15 Dec lock-up release and Nasdaq-100 entry on 21 Dec are still scheduled.",
+  "status": "Reuters reports finance officials from five states asked Nasdaq and FTSE Russell to pause adding Anthropic to their indexes, and Quartz says Nasdaq, LSEG and Anthropic declined to comment; Invezz reports the shares fell for a second session on Tue. BigGo cites a JPMorgan estimate that index funds need to buy about $12.7 billion of the stock, and the Russell add after the 11 Dec close, the 15 Dec lock-up release and Nasdaq-100 entry on 21 Dec remain scheduled.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -57,14 +42,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-11",
   "next_label": "Russell index add after close, unless delayed; lock-up 15 Dec, Nasdaq-100 entry 21 Dec",
-  "sources": "Reuters, Yahoo Finance, Morningstar, The Next Web, Motley Fool, Fox Business, Nasdaq.com, Bloomberg"
+  "sources": "Reuters, Bloomberg, Yahoo Finance, Quartz, BNN Bloomberg, Stocktwits, Nasdaq.com, Invezz"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "AP reports Iran's Revolutionary Guards said three tankers hit mines on Mon while UKMTO said two tankers were struck by unknown projectiles, and Al Jazeera reports the Guards claimed two more mine hits as the US Treasury issued new Iran sanctions. It is unclear whether the Iranian and UKMTO reports describe the same ships, and the US blockade of Iranian ports continues with no deal reported.",
+  "status": "Bloomberg reports two US-sanctioned, Iran-linked gas tankers were hit in the Gulf of Oman over the weekend, one by a US aircraft after CENTCOM said its crew ignored blockade orders, and CENTCOM says it has turned back 166 vessels and disabled seven since July. Iran's claims of more mine hits in Hormuz have not been independently confirmed, and the blockade continues with no deal reported.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -77,6 +62,21 @@
   },
   "next_date": "",
   "next_label": "",
-  "sources": "AP, Reuters, Al Jazeera, Al Arabiya, IranWire, AFP"
+  "sources": "Bloomberg, The Hill, Fox News, CBS News, AP, Al Jazeera, Reuters"
+ },
+ {
+  "id": "openai-revenue",
+  "title": "OpenAI revenue stalls below target, AI chips slide",
+  "since": "2026-12-03T21:00:00Z",
+  "since_label": "Thu 3 Dec close, before the WSJ report",
+  "status": "CNBC reports Broadcom beat estimates after the close on 9 Dec, guided next-quarter revenue to $38.7 billion and rose about 2% after hours, and Stock Titan reports AI chip revenue of $22.3 billion, above its own forecast. Schwab notes OpenAI pushed back on the Wall Street Journal report; OpenAI's funding round is still open, and Thu 10 Dec is the first full session after the results.",
+  "why": "OpenAI is the biggest buyer of AI computing, so doubts about its revenue hit chipmakers and the Nasdaq, which alts track.",
+  "asset": "",
+  "asset_label": "",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "next_date": "2026-12-10",
+  "next_label": "First full session after Broadcom results",
+  "sources": "Wall Street Journal, CNBC, Investing.com, Stock Titan, Schwab, AOL, Techi"
  }
 ]
