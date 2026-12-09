@@ -1,56 +1,11 @@
 {
- "run": "2026-12-08T20:47:58Z",
- "mode": "trade",
+ "run": "2026-12-09T06:04:14Z",
+ "mode": "mark",
  "errors": [],
- "review": true,
+ "review": null,
  "ubik_key": "holder",
  "forecasts": 102,
  "with_probability": 102,
  "marked": 1,
- "review_items": 114,
- "review_model": "claude-sonnet-5-5",
- "review_batches": {
-  "ok": 8,
-  "failed": 0
- },
- "shadow_tracked": 247,
- "candidates": 491,
- "why_not": {
-  "asset: single stock: watched, not traded": 343,
-  "asset: expected move under #": 108,
-  "asset: rate: not traded yet": 15,
-  "asset: no price feed for this symbol": 14,
-  "asset: reward/risk # needs #": 6,
-  "contract: edge after costs # points, # expected return": 4,
-  "asset: etf: not traded yet": 1
- },
- "assets_expected_pct_top5": [
-  1.05,
-  0.9,
-  0.76,
-  0.72,
-  0.55
- ],
- "contracts_seen": 4,
- "contracts_positive_edge": 1,
- "contracts_best_edge_pts": 4.0,
- "market_relations": {
-  "effect": 11,
-  "driver": 116,
-  "broader": 5,
-  "narrower": 9,
-  "overlap": 16,
-  "same": 2
- },
- "assets_by_class": {
-  "etf": 1,
-  "stock": 343,
-  "crypto": 9,
-  "index": 16,
-  "commodity": 64,
-  "currency": 39,
-  "rate": 15
- },
- "passed": 0,
  "open": 1
 }
