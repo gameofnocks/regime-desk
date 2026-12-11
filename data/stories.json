@@ -4,22 +4,22 @@
   "title": "Nvidia files late 10-Q, discloses SEC and DOJ probes",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Reuters and CNBC report that Nvidia filed its delayed 10-Q on Wed 9 Dec, disclosing that the SEC, Justice and Commerce departments and state authorities are investigating matters including Megaspeed, export controls and Huang. Nvidia warns that export-control fines are reasonably possible and could be material, and Reuters says the shares rose as much as 3% after hours. The probes, a review of Taiwan deliveries to one customer and the board investigation are still open.",
+  "status": "CNBC reports that House Intelligence Committee members criticized Huang after his closed-door testimony on Thu 10 Dec, in which he proposed that Nvidia keep ownership of AI systems used by smaller cloud providers, and Yahoo Finance says the shares fell about 5% as the Nasdaq dropped 3%. The Next Web reports the 10-Q also disclosed a grand jury subpoena on Megaspeed and eight shareholder lawsuits, and the SEC, DOJ, Commerce and state probes are still open.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-10",
-  "next_label": "First session after the 10-Q filing; closed House Intelligence session per earlier reports",
-  "sources": "Reuters, CNBC, ABC News, MarketScreener, BigGo, Fortune, Quartz, Bloomberg"
+  "next_date": "",
+  "next_label": "",
+  "sources": "CNBC, Yahoo Finance, The Next Web, Washington Examiner, Reuters, Bloomberg"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "Yahoo Finance reports bitcoin rebounded about 8% to near $50,560 but is still about 14% below a week ago, and CoinDesk reports it has bounced from a low near $40,000 as quantum fears ease. CoinDesk notes the NSA has not said which systems are at risk, and the Bitcoin Core quantum fix proposals expected by the end of January are still pending.",
+  "status": "Archyde, citing Nasdaq data, reports bitcoin fell about 6% to near $47,300 on Thu 10 Dec after the Fed hike and sticky inflation erased its rebound above $50,000, and CoinGlass data show about $584 million of liquidations. 24/7 Wall St reports the NSA has not named the AI discoveries behind its notice, and Bitcoin developers have promised quantum-safe signature drafts by the end of January 2027.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -27,29 +27,29 @@
   "bench_label": "Nasdaq 100",
   "next_date": "",
   "next_label": "",
-  "sources": "Yahoo Finance, CoinDesk, CBS News, Fox Business, Al Jazeera, CNBC, Reuters, Fortune"
+  "sources": "Archyde, 24/7 Wall St, Fortune, Fox Business, Yahoo Finance, CoinDesk, Unchained"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Bloomberg reports that finance officials from five states and the New York City comptroller have asked FTSE Russell and Nasdaq to delay adding Anthropic to their indexes, and TokenPost says neither had responded publicly as of 8 Dec. BigGo cites a JPMorgan estimate that index funds need about $12.7 billion of the stock, and the Russell add after the Fri 11 Dec close and Nasdaq-100 entry before the 21 Dec open remain scheduled.",
+  "status": "Reuters reports that FTSE Russell plans to add Anthropic to its Russell US indexes after the close on Fri 11 Dec, and Nasdaq plans to add it to the Nasdaq-100 before the 21 Dec open, even though five states and the New York City comptroller have asked for a delay. BigGo cites a JPMorgan estimate that index funds need about $12.7 billion of the stock, and neither index provider has said publicly whether it will change its plans.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-11",
-  "next_label": "Russell US index add after close unless delayed; lock-up release mid-Dec, Nasdaq-100 entry 21 Dec",
-  "sources": "Bloomberg, Reuters, Yahoo Finance, TokenPost, BigGo, Invezz, TipRanks, Quartz"
+  "next_label": "Russell US index add after close unless delayed; Nasdaq-100 entry before 21 Dec open",
+  "sources": "Reuters, Bloomberg, Quartz, TokenPost, BigGo, IBTimes, Crypto Briefing"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Treasury Secretary Bessent says Iran will lose all oil income by the end of December, while 24/7 Wall St, citing the Wall Street Journal, reports Iran has moved about $1 billion of cargo around the US blockade and Brent has slipped below $90 on ample supply. Iran's claims of more tanker mine hits remain unconfirmed, and HNGN reports Tehran's seven-demand offer to reopen the strait has had no answer.",
+  "status": "Arab News and OilPrice.com report that CENTCOM chief Adm. Brad Cooper said on Thu 10 Dec the blockade has cost Iran more than $35 billion in oil revenue, and CBS News reports Iran ordered a nationwide shutdown amid gas shortages. OilPrice.com, citing the Wall Street Journal, says Iran is still moving fuel by land and sea routes, and Breitbart reports Tehran still wants the blockade and sanctions lifted before any talks.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -61,22 +61,7 @@
    "label": "Blockade ends by 31 Dec"
   },
   "next_date": "2026-12-31",
-  "next_label": "Bessent's end-of-month deadline for Iran's oil income",
-  "sources": "Wall Street Journal, 24/7 Wall St, HNGN, Zee Business, OilPrice.com, Bloomberg, AP, Reuters"
- },
- {
-  "id": "openai-revenue",
-  "title": "OpenAI revenue stalls below target, AI chips slide",
-  "since": "2026-12-03T21:00:00Z",
-  "since_label": "Thu 3 Dec close, before the WSJ report",
-  "status": "Swingfolio reports Broadcom posted fourth-quarter revenue of $35.4 billion, up 97%, guided to about $38.7 billion and rose about 0.6% after hours, after chip stocks led a 0.6% Nasdaq 100 gain on Wed despite the Fed's hike. Schwab notes OpenAI pushed back on the Wall Street Journal report, and OpenAI's funding round is still open with no new revenue reports found since.",
-  "why": "OpenAI is the biggest buyer of AI computing, so doubts about its revenue hit chipmakers and the Nasdaq, which alts track.",
-  "asset": "",
-  "asset_label": "",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-10",
-  "next_label": "First full session after Broadcom results",
-  "sources": "Wall Street Journal, CNBC, Swingfolio, Futu, Business Recorder, Schwab, Stock Titan"
+  "next_label": "US officials' end-of-year date for Iran's oil income to run out",
+  "sources": "Arab News, OilPrice.com, CBS News, Wall Street Journal, Breitbart, Reuters, AP"
  }
 ]
