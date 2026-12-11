@@ -12,7 +12,8 @@ Private inputs (wallet addresses, hand-entered amounts) come from desk_private.b
 daily_status.json says how the run went: steps, counts and error names only, never amounts or addresses.
 
 Env: PAPER_KEY (needed), ANTHROPIC_API_KEY (for the brief and the stories; without it both are carried over),
-     FORCE=1 to run even if today's run already succeeded, DESK_MODEL to choose the model.
+     FORCE=1 to run even if today's run already succeeded, DESK_MODEL to choose the model,
+     KEEP_AI=1 (set on a code push) to keep today's stories and brief when today's run already wrote them.
 """
 import csv, io, json, os, subprocess, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
@@ -250,6 +251,7 @@ def main():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if state.get("last_ok") == today and os.environ.get("FORCE") != "1":
         log("today's run already succeeded"); return
+    keep_ai = os.environ.get("KEEP_AI") == "1" and state.get("last_ok") == today      # a rerun after a code push: no paid calls
     os.makedirs(OUT, exist_ok=True)
 
     # the book: yesterday's, unless the owner's file has changed since, and then its amounts win
@@ -278,7 +280,10 @@ def main():
     # 2. stories
     old = json.load(open(STORIES)); stories = old
     try:
-        stories = check_story_markets(refresh_stories(old, status), old)
+        if keep_ai:
+            status["stories"] = {"kept": True}
+        else:
+            stories = check_story_markets(refresh_stories(old, status), old)
     except Exception as e:
         status["errors"].append(f"stories kept as they were: {str(e)[:160]}")
         stories = old
@@ -301,7 +306,10 @@ def main():
 
     # 4. the brief
     try:
-        brief = write_brief(prev_brief, scan, status)
+        if keep_ai and prev_brief and prev_brief[0].get("date") == today:
+            brief = prev_brief; status["brief"] = {"kept": True}
+        else:
+            brief = write_brief(prev_brief, scan, status)
     except Exception as e:
         status["errors"].append(f"brief carried over from before: {str(e)[:160]}")
         brief = prev_brief

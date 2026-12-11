@@ -43,6 +43,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UBIK_KEY: ${{ secrets.UBIK_KEY }}
           FORCE: ${{ github.event_name != 'schedule' && '1' || '' }}
+          # a code push reruns the data but keeps today's stories and brief; "Run workflow" by hand writes them again
+          KEEP_AI: ${{ github.event_name == 'push' && '1' || '' }}
         run: python3 tools/daily_run.py
       - name: Commit
         run: |
