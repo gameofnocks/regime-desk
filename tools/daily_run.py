@@ -25,7 +25,7 @@ WORK = os.environ.get("DESK_WORK", "/tmp/desk")
 OUT = os.path.join(WORK, "out")
 PRIVATE, STATE, STATUS = os.path.join(ROOT, "desk_private.bin"), os.path.join(ROOT, "desk_state.bin"), os.path.join(ROOT, "daily_status.json")
 STORIES, EVENTS = os.path.join(ROOT, "data", "stories.json"), os.path.join(ROOT, "data", "events.json")
-MODELS = [os.environ.get("DESK_MODEL") or "claude-opus-5-5", "claude-sonnet-5-5"]
+MODELS = [os.environ.get("DESK_MODEL") or "claude-sonnet-5-5", "claude-haiku-5-5"]   # Sonnet since 11 Dec 2026, half the price of Opus; Haiku if it fails
 NEEDED = ["regime_history", "regime_components", "markets", "book", "calendar", "projection", "projection_summary", "forward", "alt_phase", "daily_summary"]
 CHAIN_NAME = {"robinhood": "Robinhood Chain", "base": "Base", "solana": "Solana", "ethereum": "Ethereum"}
 
