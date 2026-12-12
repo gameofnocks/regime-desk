@@ -4,22 +4,22 @@
   "title": "Nvidia files late 10-Q, discloses SEC and DOJ probes",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Benzinga reports that House Intelligence Committee members from both parties criticized Huang after the classified session on Thu 10 Dec, and CNBC says Nvidia closed down more than 5% as the Nasdaq Composite fell 3.03%. TokenPost reports the 10-Q warned that fines tied to export-controlled shipments to a Taiwan customer could be material, and the SEC, DOJ and House inquiries are still open.",
+  "status": "TechCrunch reports Nvidia closed Thursday at $125.57, down 5.5%, erasing the rally from Huang's 23 Nov return, and CNBC says the 10-Q discloses SEC, DOJ and Commerce Department probes. The WSJ, via Global Eye 24, reports Rep. Maxine Waters asked the SEC to probe his reinstatement, Rep. Pat Fallon said Huang should no longer lead Nvidia, and Tilt says Commerce Secretary Lutnick testifies before the Senate Banking Committee next week.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "",
-  "next_label": "",
-  "sources": "CNBC, Bloomberg, Benzinga, TokenPost, Decrypt, Yahoo Finance"
+  "next_label": "Lutnick to testify before Senate Banking Committee next week (date not given)",
+  "sources": "CNBC, TechCrunch, Investing.com, Forbes, Tilt, Global Eye 24"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "CoinGlass data show bitcoin near $47,600, down 5.65% in 24 hours, and Scientific American says the New York Times reported that Anthropic researchers used AI to find weaknesses in the elliptic-curve cryptography Bitcoin uses. CoinDesk notes the NSA has not said which cryptography its warning concerns, and Bitcoin developers are targeting quantum-resistant signature drafts by the end of January 2027.",
+  "status": "BigGo, citing CoinGecko, shows bitcoin near $46,700, down 21% since 1 Dec, while CNBC says the NSA and other agencies called the findings no immediate and widespread threat. CNBC also cites Reuters that the NSA is weighing limits on AI cryptography research, and CoinDesk notes the NSA has not said which cryptography its warning concerns.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -27,29 +27,44 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "CoinGlass, Scientific American, CoinDesk, Nasdaq, CBS News, Fox Business, Yahoo Finance"
+  "sources": "CNBC, BigGo, Bitcoin.com, CoinDesk, Euronews, Yahoo Finance"
+ },
+ {
+  "id": "ai-debt-neocloud",
+  "title": "Nscale pauses Anthropic site, AI data center debt fears",
+  "since": "2026-12-09T13:00:00Z",
+  "since_label": "Wed 9 Dec 13:00 UTC, before Nscale dropped its Anyscale deal and paused Monarch",
+  "status": "Reuters reports Nscale paused construction at its West Virginia data center for Anthropic over a funding gap, and CNBC says the news fed Thursday's S&P 500 fall of nearly 3%. Reuters, citing Bloomberg, says Blue Owl shelved a sale of Stack Infrastructure's Asia-Pacific data centers, and Nscale expects financing to close in the first quarter of 2027.",
+  "why": "Debt-funded data center buildouts underpin chip demand and AI valuations, so funding stress hits the Nasdaq and BTC together.",
+  "asset": "",
+  "asset_label": "",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "next_date": "",
+  "next_label": "Nscale expects Monarch financing to close in Q1 2027",
+  "sources": "Reuters, CoinDesk, CNBC, Bloomberg, TechCrunch, Yahoo Finance"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Stocktwits reports FTSE Russell plans to add Anthropic to Russell US indexes after the close on 11 Dec and Nasdaq plans its Nasdaq-100 entry before the 21 Dec open, despite delay requests from five states and New York City, and Nasdaq, LSEG and Anthropic have not issued statements on the request. Bloomberg reports Nscale is pausing construction of a West Virginia data center for Anthropic, and Nscale expects its financing to close in the first quarter of 2027.",
+  "status": "Yahoo Finance, citing Bloomberg, reports FTSE Russell was to add Anthropic to its US indexes after the close on 11 Dec and Nasdaq to add it to the Nasdaq-100 before the 21 Dec open, despite delay requests from five states and New York City. Nasdaq, LSEG and Anthropic declined to comment, and no report yet confirms the Russell addition took place.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
-  "next_date": "2026-12-11",
-  "next_label": "Russell US index add after close today unless delayed; Nasdaq-100 entry before 21 Dec open",
-  "sources": "Reuters, Bloomberg, CNBC, Yahoo Finance, Stocktwits, Quartz, International Finance, BigGo"
+  "next_date": "2026-12-14",
+  "next_label": "Russell add takes effect and bank research starts 14 Dec; Nasdaq-100 entry before 21 Dec open",
+  "sources": "Bloomberg, Reuters, CNBC, Yahoo Finance, BigGo, Stocktwits"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Arab News reports CENTCOM chief Adm. Brad Cooper said the US blockade has deprived Iran of more than $35 billion in oil revenue, and the IMF says Iran's seaborne oil exports are effectively stopped. ANI reports Iran's acting petroleum minister disputed the US claims, and the blockade and Hormuz shipping restrictions remain in place.",
+  "status": "Longbridge reports Brent settled near $84.5 on Friday, down 6.25% to a four-month low, after a 213-208 House vote to curb the Iran war and Netanyahu's replacement by Eisenkot, per CBS News via FinanceFeeds. CENTCOM says the blockade has denied Iran over $35 billion in oil revenue and attacks on Hormuz shipping continue, and the Senate has not voted on the House measure.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -62,6 +77,6 @@
   },
   "next_date": "2026-12-31",
   "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "Arab News, ANI, TRT World, Middle East Monitor, Times of Israel, CoinDesk"
+  "sources": "Longbridge, FinanceFeeds, CNBC, Al Jazeera, Breitbart, Arab News, CoinDesk"
  }
 ]

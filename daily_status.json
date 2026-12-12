@@ -1,9 +1,9 @@
 {
- "ran_at": "2026-12-11T08:45:55Z",
+ "ran_at": "2026-12-12T00:51:28Z",
  "ok": true,
  "steps": {
   "wallets": {
-   "changed": 0,
+   "changed": 1,
    "added": 0,
    "removed": 0,
    "manual": 0,
@@ -15,16 +15,21 @@
    "stories": true
   },
   "site": {
-   "built": "2026-12-11T08:52:50Z",
+   "built": "2026-12-12T00:59:43Z",
    "files": 19,
    "snapshots": 9
   }
  },
  "errors": [],
  "stories": {
-  "kept": true
+  "model": "claude-sonnet-5-5",
+  "before": 4,
+  "after": 5,
+  "added": 1,
+  "removed": 0
  },
  "brief": {
-  "kept": true
+  "model": "claude-sonnet-5-5",
+  "chars": 4473
  }
 }
