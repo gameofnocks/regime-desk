@@ -1,11 +1,54 @@
 {
- "run": "2026-12-13T03:13:13Z",
- "mode": "mark",
+ "run": "2026-12-13T18:20:31Z",
+ "mode": "trade",
  "errors": [],
- "review": null,
+ "review": true,
  "ubik_key": "holder",
- "forecasts": 91,
- "with_probability": 91,
+ "forecasts": 90,
+ "with_probability": 90,
  "marked": 2,
+ "review_items": 92,
+ "review_model": "claude-sonnet-5-5",
+ "review_batches": {
+  "ok": 8,
+  "failed": 0
+ },
+ "shadow_tracked": 271,
+ "candidates": 446,
+ "why_not": {
+  "asset: single stock: watched, not traded": 331,
+  "asset: expected move under #": 87,
+  "asset: rate: not traded yet": 9,
+  "asset: no price feed for this symbol": 8,
+  "contract: edge after costs # points, # expected return": 6,
+  "asset: reward/risk # needs #": 4,
+  "contract: Claude vetoed: The market's YES covers only a #bp-or-smaller": 1
+ },
+ "assets_expected_pct_top5": [
+  4.46,
+  2.28,
+  1.3,
+  0.56,
+  0.48
+ ],
+ "contracts_seen": 7,
+ "contracts_positive_edge": 2,
+ "contracts_best_edge_pts": 7.4,
+ "market_relations": {
+  "effect": 9,
+  "driver": 86,
+  "overlap": 20,
+  "narrower": 6,
+  "broader": 1
+ },
+ "assets_by_class": {
+  "stock": 331,
+  "commodity": 46,
+  "crypto": 11,
+  "rate": 9,
+  "currency": 31,
+  "index": 11
+ },
+ "passed": 0,
  "open": 2
 }
