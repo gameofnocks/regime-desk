@@ -1,11 +1,11 @@
 {
- "run": "2026-12-12T11:26:45Z",
+ "run": "2026-12-13T03:13:13Z",
  "mode": "mark",
  "errors": [],
  "review": null,
  "ubik_key": "holder",
- "forecasts": 93,
- "with_probability": 93,
+ "forecasts": 91,
+ "with_probability": 91,
  "marked": 2,
  "open": 2
 }
