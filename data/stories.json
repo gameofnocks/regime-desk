@@ -4,7 +4,7 @@
   "title": "Nvidia files late 10-Q, discloses SEC and DOJ probes",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "CNBC reports Nvidia closed Thursday at $125.57, erasing the rally from Huang's 23 Nov return, and its 10-Q discloses SEC, DOJ and Commerce Department probes. 24/7 Wall St. says Rep. Maxine Waters asked the SEC on 11 Dec whether it is examining his reinstatement, and no such probe is confirmed.",
+  "status": "Investing.com data show Nvidia closed Friday at $127.53 after touching $123.88, its lowest since May 2025, and its 10-Q lists SEC, Justice Department and Commerce Department probes. Axios reports the Senate Banking Committee authorized a subpoena if Lutnick skips his 17 Dec hearing, and no SEC probe of Huang's reinstatement is confirmed.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
@@ -12,14 +12,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-17",
   "next_label": "Lutnick testifies before the Senate Banking Committee on Nvidia chip exports",
-  "sources": "CNBC, 24/7 Wall St., Washington Post, Startup Fortune, Tilt, Panic Drop"
+  "sources": "Investing.com, Axios, CBS News, Reuters, Fox News, Nvidia 10-Q"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "Panic Drop reports bitcoin near $47,500 on Saturday and heading for a record tenth straight weekly fall, while CBS News says CISA called the AI findings no immediate and widespread threat to that cryptography. ABC News says the NSA has not said whether bitcoin's cryptography is affected, and Anthropic says the weaknesses it found have always existed.",
+  "status": "Bitcoin Magazine reports Anthropic and OpenAI said on 5 Dec that the weaknesses their models found are not an immediate threat, and crypto.news says bitcoin rose about 2% to $48,361 on 13 Dec as ETF inflows returned. Cult of Money says the two companies have not said whether the elliptic curve math behind bitcoin is affected.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -27,29 +27,29 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "Panic Drop, CBS News, ABC News, NBC News, Yahoo Finance, Unchained"
+  "sources": "Bitcoin Magazine, crypto.news, CBS News, Cult of Money, Yahoo Finance"
  },
  {
   "id": "ai-debt-neocloud",
   "title": "Nscale pauses Anthropic site, AI data center debt fears",
   "since": "2026-12-09T13:00:00Z",
   "since_label": "Wed 9 Dec 13:00 UTC, before Nscale dropped its Anyscale deal and paused Monarch",
-  "status": "Reuters, via Business Standard, reports Nscale paused construction of its West Virginia Monarch campus for Anthropic, and Nscale says full financing is not secured and it expects it to close in the first quarter of 2027. Bloomberg, via Tech Times, reports Nscale needs at least $30 billion and Anthropic can end its roughly $44.6 billion contract if funding fails, and AOL says talks with Nvidia on a loan guarantee are reportedly unresolved.",
+  "status": "Nscale said on 9 Dec that full financing for its Monarch campus in West Virginia is not secured and it expects it to close in the first quarter of 2027, per TechCrunch and Tech Times. Bloomberg, via Tech Times, reports Anthropic can end its roughly $44.6 billion of agreements if financing or launch deadlines are missed, and BigGo says Nscale has until February to arrange financing and is in talks with Nvidia.",
   "why": "Debt-funded data center buildouts underpin chip demand and AI valuations, so funding stress hits the Nasdaq and BTC together.",
   "asset": "",
   "asset_label": "",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "",
-  "next_label": "Nscale expects Monarch financing to close in Q1 2027",
-  "sources": "Reuters, Bloomberg, Yahoo Finance, FinanceFeeds, AOL, Tech Times"
+  "next_label": "Nscale's reported February financing deadline; it expects Monarch financing to close in Q1 2027",
+  "sources": "Bloomberg, TechCrunch, Tech Times, BigGo, Briefs"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Startup Fortune reports Nasdaq published its reconstitution results after the close on 11 Dec, with Anthropic joining the Nasdaq-100 before the 21 Dec open and CoreWeave dropped, and BigGo says a 15 Dec share unlock could add supply. JPMorgan, per Reuters via Nasdaq.com, estimates index funds must buy about $12.7 billion of the stock, and no report found confirms the FTSE Russell addition.",
+  "status": "Yahoo Finance reports up to 303 million Anthropic shares, about $35 billion at roughly $117, unlock on 15 Dec, while index funds must hold the stock by the 18 Dec close ahead of its 21 Dec Nasdaq-100 entry, with buying estimated at $8 billion to JPMorgan's $12.7 billion. The Motley Fool says FTSE Russell is adding it to the Russell 1000 after the 11 Dec close, and more unlocks follow on 5 and 19 Jan.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -57,14 +57,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2026-12-15",
   "next_label": "Share unlock on 15 Dec; Nasdaq-100 entry before the 21 Dec open",
-  "sources": "Startup Fortune, BigGo, Nasdaq.com, CNBC, Investing.com, Yahoo Finance"
+  "sources": "Yahoo Finance, Motley Fool, Admiral Markets, FinanceFeeds, BigGo, Invezz"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Reuters, via The Daily Star, reports Brent settled Friday at $84.77, down 6% to its lowest since August, after a 213-208 House vote to curb the Iran war and Netanyahu's replacement by Eisenkot. MarketSpeaker says Trump is not planning major Iran decisions before January, and the Senate has not voted on the House measure in any report found.",
+  "status": "Reuters, via The Daily Star, reports Brent settled Friday at $84.77, down 6% to its lowest since August, after the House voted 213-208 to curb the Iran war and Netanyahu left office. FinanceFeeds says nothing has been agreed and US officials say further attacks remain possible, and MarketSpeaker says Trump is not planning major Iran decisions before January.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -77,6 +77,6 @@
   },
   "next_date": "2026-12-31",
   "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "Reuters, The Daily Star, MarketSpeaker, FinanceFeeds, TT News, CoinDesk"
+  "sources": "Reuters, The Daily Star, FinanceFeeds, MarketSpeaker, Nation Thailand, CoinDesk"
  }
 ]
