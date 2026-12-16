@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-15T02:52:51Z",
+ "ran_at": "2026-12-16T02:40:47Z",
  "ok": true,
  "steps": {
   "wallets": {
-   "changed": 0,
+   "changed": 1,
    "added": 0,
-   "removed": 0,
+   "removed": 1,
    "manual": 0,
    "errors": 0
   },
@@ -15,7 +15,7 @@
    "stories": true
   },
   "site": {
-   "built": "2026-12-15T03:01:16Z",
+   "built": "2026-12-16T02:49:04Z",
    "files": 19,
    "snapshots": 9
   }
@@ -30,6 +30,6 @@
  },
  "brief": {
   "model": "claude-sonnet-5-5",
-  "chars": 4795
+  "chars": 4663
  }
 }
