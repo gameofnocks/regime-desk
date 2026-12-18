@@ -1,12 +1,12 @@
 {
- "ran_at": "2026-12-18T14:49:51Z",
+ "ran_at": "2026-12-18T19:36:18Z",
  "pegged_skipped": [
   "U",
   "RWUSD"
  ],
  "coins": 100,
- "last_hour": "2026-12-18T13:00:00Z",
+ "last_hour": "2026-12-18T18:00:00Z",
  "history_hours": 999,
  "chains": 8,
- "stable_readings_kept": 18
+ "stable_readings_kept": 19
 }
