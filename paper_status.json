@@ -1,13 +1,13 @@
 {
- "run": "2026-12-17T21:27:46Z",
+ "run": "2026-12-18T00:57:28Z",
  "mode": "mark",
  "errors": [
   "mark contract: HTTPError"
  ],
  "review": null,
  "ubik_key": "holder",
- "forecasts": 84,
- "with_probability": 84,
+ "forecasts": 82,
+ "with_probability": 82,
  "marked": 3,
  "open": 3
 }
