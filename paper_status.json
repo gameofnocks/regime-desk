@@ -1,57 +1,13 @@
 {
- "run": "2026-12-18T14:19:18Z",
- "mode": "trade",
+ "run": "2026-12-18T19:13:04Z",
+ "mode": "mark",
  "errors": [
   "mark contract: HTTPError"
  ],
- "review": true,
+ "review": null,
  "ubik_key": "holder",
  "forecasts": 82,
  "with_probability": 82,
- "marked": 3,
- "review_items": 82,
- "review_model": "claude-sonnet-5-5",
- "review_batches": {
-  "ok": 7,
-  "failed": 0
- },
- "shadow_tracked": 294,
- "candidates": 394,
- "why_not": {
-  "asset: single stock: watched, not traded": 287,
-  "asset: expected move under #": 73,
-  "asset: rate: not traded yet": 9,
-  "contract: edge after costs # points, # expected return": 8,
-  "asset: no price feed for this symbol": 8,
-  "asset: reward/risk # needs #": 7,
-  "contract: Claude vetoed: A ceasefire holding through Jan # would imply": 1
- },
- "assets_expected_pct_top5": [
-  1.84,
-  1.72,
-  1.32,
-  0.96,
-  0.73
- ],
- "contracts_seen": 10,
- "contracts_positive_edge": 4,
- "contracts_best_edge_pts": 17.0,
- "market_relations": {
-  "overlap": 22,
-  "driver": 92,
-  "broader": 4,
-  "same": 1,
-  "narrower": 5,
-  "effect": 4
- },
- "assets_by_class": {
-  "commodity": 36,
-  "crypto": 14,
-  "index": 11,
-  "stock": 287,
-  "currency": 27,
-  "rate": 9
- },
- "passed": 1,
+ "marked": 4,
  "open": 4
 }
