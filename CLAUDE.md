@@ -18,8 +18,7 @@ A crypto regime dashboard on a 2–3 week window.
 - Jobs commit to `main` every hour: pull before you push.
 
 ## CURRENT STATE (19 Dec 2026)
-- Done: v3 with the Conditions score; AIXBT removed.
-- Open: whether to drop the Nansen panels. No Nansen key is set, so that job does nothing.
+- Done: v3 with the Conditions score; AIXBT and the Nansen panels removed; Nansen job turned off.
 - Open: a push can still trigger paid calls if it changes `tools/paper_backtest.py` or its workflow, or the daily-run code before that day's run has succeeded.
 - Open: the paper review and replay have no Haiku fallback.
-- Next action: decide on the Nansen panels.
+- Next action: decide how to stop code pushes from triggering paid calls.

@@ -96,10 +96,10 @@
   async function unlock(raw) {
     const priv = await crypto.subtle.importKey('pkcs8', raw, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
     const more = (name) => open(name, priv, true).catch(() => null);   // parts that other jobs refresh on their own clock
-    const [app, data, flows, nansen] = await Promise.all([open('app.bin', priv), open('data.bin', priv), more('flows.bin'), more('nansen.bin')]);
+    const [app, data, flows] = await Promise.all([open('app.bin', priv), open('data.bin', priv), more('flows.bin')]);
     data.files = data.files || {}; data.snap = data.snap || {};
-    [flows, nansen].forEach((x) => { if (x) { Object.assign(data.files, x.files || {}); Object.assign(data.snap, x.snap || {}); } });
-    start(app, data, () => Promise.all([more('flows.bin'), more('nansen.bin')]));
+    if (flows) { Object.assign(data.files, flows.files || {}); Object.assign(data.snap, flows.snap || {}); }
+    start(app, data, () => Promise.all([more('flows.bin')]));
   }
   const say = (t, err) => { const m = $('msg'); m.textContent = t; m.className = err ? 'err' : ''; };
   $('lock-form').addEventListener('submit', async (e) => {
@@ -145,7 +145,7 @@
         else {
           const a = answerFor(id);
           if (a === null) r = { status: 'loading', data: null };
-          else if (a === undefined) r = /^nansen_/.test(id) ? { status: 'loading', data: null } : { status: 'error', data: null, message: 'Not part of the standalone copy' };   // Nansen parts without data show a dash
+          else if (a === undefined) r = { status: 'error', data: null, message: 'Not part of the standalone copy' };
           else { const out = loaders[id] ? loaders[id]({ answer: a, args: params }) : a; r = { status: 'ok', data: out.rows || out.data || out }; }
         }
       } catch (e) { r = { status: 'error', data: null, message: String(e && e.message || e) }; }

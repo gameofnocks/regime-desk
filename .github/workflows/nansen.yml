@@ -1,17 +1,9 @@
 name: Nansen on-chain flows
 
-# Three times a day: Nansen's token screener for Robinhood Chain and Base, and flows by wallet type for the
-# followed tokens, stored encrypted for the site. Does nothing until the repository has a NANSEN_API_KEY secret.
-# Each run makes 15 requests.
+# Turned off 19 December 2026: the desk no longer shows Nansen data. The schedule and the push start are removed.
+# The workflow is also disabled on GitHub; the file stays for reference.
 on:
-  schedule:
-    - cron: "23 1,9,17 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/nansen.yml"
-      - "nansen_trigger.txt"
 
 permissions:
   contents: write
