@@ -1,35 +1,23 @@
 {
- "ran_at": "2026-12-18T13:28:06Z",
- "ok": true,
+ "ran_at": "2026-12-19T12:50:14Z",
+ "ok": false,
  "steps": {
   "wallets": {
    "changed": 1,
-   "added": 1,
+   "added": 0,
    "removed": 0,
    "manual": 0,
    "errors": 0
-  },
-  "collector": {
-   "files": 17,
-   "themes": true,
-   "stories": true
-  },
-  "site": {
-   "built": "2026-12-18T13:36:06Z",
-   "files": 19,
-   "snapshots": 9
   }
  },
- "errors": [],
+ "errors": [
+  "collector failed twice; the site keeps yesterday's data"
+ ],
  "stories": {
   "model": "claude-sonnet-5-5",
   "before": 5,
   "after": 5,
   "added": 0,
   "removed": 0
- },
- "brief": {
-  "model": "claude-sonnet-5-5",
-  "chars": 4567
  }
 }
