@@ -1,29 +1,13 @@
 {
- "run": "2026-12-20T13:42:00Z",
- "mode": "trade",
+ "run": "2026-12-20T18:45:51Z",
+ "mode": "mark",
  "errors": [
   "mark contract: HTTPError"
  ],
- "review": true,
+ "review": null,
  "ubik_key": "invalid",
  "forecasts": 85,
  "with_probability": 0,
  "marked": 4,
- "review_items": 0,
- "review_model": "claude-sonnet-5-5",
- "review_batches": {
-  "ok": 0,
-  "failed": 0
- },
- "shadow_tracked": 294,
- "candidates": 0,
- "why_not": {},
- "assets_expected_pct_top5": [],
- "contracts_seen": 0,
- "contracts_positive_edge": 0,
- "contracts_best_edge_pts": 0,
- "market_relations": {},
- "assets_by_class": {},
- "passed": 0,
  "open": 4
 }
