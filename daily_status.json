@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-19T15:12:47Z",
+ "ran_at": "2026-12-20T12:55:07Z",
  "ok": false,
  "steps": {
   "wallets": {
-   "changed": 1,
-   "added": 0,
-   "removed": 0,
+   "changed": 0,
+   "added": 1,
+   "removed": 2,
    "manual": 0,
    "errors": 0
   }
