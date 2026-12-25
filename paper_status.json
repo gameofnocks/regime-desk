@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T23:44:04Z",
+ "run": "2026-12-25T06:52:48Z",
  "mode": "mark",
  "errors": [
   "ubik: HTTPError",
@@ -8,6 +8,6 @@
  "review": null,
  "forecasts": 0,
  "with_probability": 0,
- "marked": 2,
- "open": 2
+ "marked": 1,
+ "open": 1
 }
