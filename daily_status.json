@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T14:27:59Z",
+ "ran_at": "2026-12-25T14:21:02Z",
  "ok": true,
  "steps": {
   "wallets": {
@@ -15,7 +15,7 @@
    "stories": true
   },
   "site": {
-   "built": "2026-12-24T14:35:06Z",
+   "built": "2026-12-25T14:28:08Z",
    "files": 19,
    "snapshots": 9
   }
@@ -30,6 +30,6 @@
  },
  "brief": {
   "model": "claude-sonnet-5-5",
-  "chars": 4314
+  "chars": 4207
  }
 }
