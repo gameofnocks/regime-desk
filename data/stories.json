@@ -4,22 +4,22 @@
   "title": "Nvidia files late 10-Q, discloses SEC and DOJ probes",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Axios and ABC News report Trump said on Thursday he will sign the Export Controls Modernization Act, after days of saying he might not, and Benzinga reports China vowed resolute countermeasures. Still open is the signing date, which starts the bill's deadlines, and how China retaliates.",
+  "status": "Benzinga and Yahoo Finance report Trump said on Thursday he will sign the Export Controls Modernization Act. The Jerusalem Post, citing Reuters, reports China's Commerce Ministry said on Friday it will take resolute countermeasures if the bill becomes law. Still open are the signing date, which starts the bill's deadlines, and how China responds, including the rare earth export controls Reuters says Beijing is weighing.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-01",
-  "next_label": "Trump's signing deadline for the chip export bill, per ZeroHedge; a Democratic-led Congress starts 3 January, per PBS",
-  "sources": "Axios, ABC News, Al Jazeera, Benzinga, Yahoo Finance, ZeroHedge"
+  "next_label": "Trump's signing deadline for the chip export bill, per ZeroHedge; it becomes law without his signature after that",
+  "sources": "Benzinga, Yahoo Finance, Al Jazeera, Jerusalem Post, ZeroHedge"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Mitrade reports Anthropic closed at a record on Thursday after Wednesday's 10.9% rebound, and CoinPaper reports the shares passed $160, about 93% above the $83 IPO price. Still open is how the stock trades around the next release of up to 303 million shares on 5 January, per Cryptobriefing, with more than 1 billion shares eligible for sale by February, per CoinPaper.",
+  "status": "Investing.com reports Anthropic closed at $157.05 on Thursday, and Yahoo Finance reports it hit a record $161.87 that day, a value of about $2.1 trillion. Still open is how the stock trades around the next release of up to 303 million shares on 5 January, per Cryptobriefing.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -27,14 +27,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-05",
   "next_label": "Next lockup release, up to 303 million shares, per Cryptobriefing",
-  "sources": "Mitrade, CoinPaper, StockAnalysis, Cryptobriefing"
+  "sources": "Investing.com, Yahoo Finance, Cryptobriefing"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "The National reports Brent settled at $90.80 on Thursday, almost flat on the week, after Trump ruled out immediate military action against Iran. Benzinga reports Iran's army says three more tankers caught fire after hitting mines, which Treasury Secretary Bessent disputes; still open is whether the ship attacks continue and cut export flows.",
+  "status": "The National reports Brent settled at $90.80 on Thursday, up 0.9% on the week, after Trump ruled out immediate military action against Iran. Still open is whether ship attacks around Hormuz continue, which Reuters, cited by The National, says keep supply risks in view, and whether Iran tries to break the US blockade, as Invezz reports.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -47,14 +47,14 @@
   },
   "next_date": "2026-12-31",
   "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "The National, Benzinga, Straits Live, Invezz"
+  "sources": "The National, Investing.com, Invezz"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "Investing.com reports bitcoin rose above $49,000 this week as Anthropic's quantum-resistance research supported sentiment, and NewsBTC reports it briefly broke $50,000 on Friday before slipping back. Still open is whether Bitcoin developers deliver quantum-resistant signature drafts by the end of January, per Nasdaq.com.",
+  "status": "The Company Chronicle reports bitcoin traded near $49,300 on Saturday after a Christmas Day push above $50,000 faded, and Investing.com reports Anthropic's quantum-resistance research supported sentiment this week. Still open is whether Bitcoin developers deliver quantum-resistant signature drafts by the end of January, per Nasdaq.com.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -62,21 +62,31 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "Investing.com, NewsBTC, TokenPost, Nasdaq.com, Cointelegraph"
+  "sources": "The Company Chronicle, Investing.com, Bitcoin Magazine, Nasdaq.com"
  },
  {
-  "id": "ai-debt-neocloud",
-  "title": "Nscale pauses Anthropic site, AI data center debt fears",
-  "since": "2026-12-09T13:00:00Z",
-  "since_label": "Wed 9 Dec 13:00 UTC, before Nscale dropped its Anyscale deal and paused Monarch",
-  "status": "Bisnow, citing the Financial Times, reports a steel frame collapsed at the Monarch site this month and that Nscale delayed its IPO to March 2027; CNBC reports Nscale expects financing to close in the first quarter of 2027. Still open is whether Nvidia agrees a guarantee, with Anthropic reportedly giving Nscale until February to secure financing, per CloudNews.",
-  "why": "Debt-funded data center buildouts underpin chip demand and AI valuations, so funding stress hits the Nasdaq and BTC together.",
+  "id": "cuba-strike",
+  "title": "US weighs strikes on Cuba, per NYT and WSJ",
+  "since": "2026-12-22T00:00:00Z",
+  "since_label": "Tue 22 Dec 00:00 UTC, before the New York Times report on strike planning",
+  "status": "The New York Times reports the US is stepping up planning for possible military or covert strikes on Cuba, and the Wall Street Journal and CNN report on similar options. The Times says Trump has made no final decision, and the Pentagon calls its troop moves routine. Still open is whether he orders action, which Kursiv reports he expects to decide within weeks.",
+  "why": "A US strike on Cuba would add a second military front to the Gulf conflict, which can weigh on risk appetite across the Nasdaq and BTC.",
   "asset": "",
   "asset_label": "",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
-  "next_date": "",
-  "next_label": "Anthropic's reported February financing deadline for Nscale; Nscale expects Monarch financing to close in Q1 2027",
-  "sources": "Bisnow, CNBC, CloudNews, Journal Arta"
+  "odds": {
+   "slug": "us-strike-on-cuba-by",
+   "pick": "December 31",
+   "label": "US strike on Cuba by 31 Dec"
+  },
+  "odds2": {
+   "slug": "will-the-us-invade-cuba-in-2026",
+   "pick": "",
+   "label": "US invades Cuba in 2026"
+  },
+  "next_date": "2026-12-31",
+  "next_label": "Close of Polymarket's US strike on Cuba by 31 December market",
+  "sources": "New York Times, Wall Street Journal, CNN, Seoul Economic Daily"
  }
 ]
