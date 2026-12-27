@@ -4,22 +4,22 @@
   "title": "Nvidia files late 10-Q, discloses SEC and DOJ probes",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Benzinga and Yahoo Finance report Trump said on Thursday he will sign the Export Controls Modernization Act. The Jerusalem Post, citing Reuters, reports China's Commerce Ministry said on Friday it will take resolute countermeasures if the bill becomes law. Still open are the signing date, which starts the bill's deadlines, and how China responds, including the rare earth export controls Reuters says Beijing is weighing.",
+  "status": "Benzinga and Yahoo Finance report Trump said on Thursday he will sign the Export Controls Modernization Act, and the Jerusalem Post reports China's Commerce Ministry said on Friday it will take resolute countermeasures if it becomes law. Still open are the signing itself, which Chip Dispatch says had not been reported as of Sunday, and how China responds, including the rare earth curbs Tech Times, citing Reuters, says Beijing is weighing.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-01",
-  "next_label": "Trump's signing deadline for the chip export bill, per ZeroHedge; it becomes law without his signature after that",
-  "sources": "Benzinga, Yahoo Finance, Al Jazeera, Jerusalem Post, ZeroHedge"
+  "next_label": "Trump's deadline to act on the chip export bill, per Reuters via Tech Times; it becomes law without his signature after that (CNBC is reported to expect Jan 2)",
+  "sources": "Benzinga, Yahoo Finance, Jerusalem Post, Tech Times, Chip Dispatch, Al Jazeera"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Investing.com reports Anthropic closed at $157.05 on Thursday, and Yahoo Finance reports it hit a record $161.87 that day, a value of about $2.1 trillion. Still open is how the stock trades around the next release of up to 303 million shares on 5 January, per Cryptobriefing.",
+  "status": "Investing.com and Yahoo Finance report Anthropic closed at $157.05 on Thursday, up 2.7%, after a record intraday high of $161.87, for a value of about $2.1 trillion. Still open is how the stock trades around the next release of up to 303 million shares on 5 January, per Cryptobriefing.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -34,7 +34,7 @@
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "The National reports Brent settled at $90.80 on Thursday, up 0.9% on the week, after Trump ruled out immediate military action against Iran. Still open is whether ship attacks around Hormuz continue, which Reuters, cited by The National, says keep supply risks in view, and whether Iran tries to break the US blockade, as Invezz reports.",
+  "status": "The National reports Brent settled at $90.80 on Thursday, up 0.9% on the week, after Trump ruled out immediate military action against Iran, and StockCircle reports Iranian state media claimed new tanker mine blasts near Hormuz on Saturday, which Treasury Secretary Bessent called a lie. Still open is whether ship attacks continue, with Tehran ruling out ceasefire talks per StockCircle, and whether Iran tries to break the US blockade, as Invezz reports.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -47,14 +47,14 @@
   },
   "next_date": "2026-12-31",
   "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "The National, Investing.com, Invezz"
+  "sources": "The National, StockCircle, Investing.com, Invezz"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "The Company Chronicle reports bitcoin traded near $49,300 on Saturday after a Christmas Day push above $50,000 faded, and Investing.com reports Anthropic's quantum-resistance research supported sentiment this week. Still open is whether Bitcoin developers deliver quantum-resistant signature drafts by the end of January, per Nasdaq.com.",
+  "status": "Yahoo Finance reports bitcoin slipped 0.99% to $49,362 on Saturday after a brief move above $50,000 over Christmas, and CoinDesk reports AI systems are increasingly finding flaws in human-written code while quantum attacks remain a big concern for Bitcoin developers. Still open is whether Bitcoin developers deliver quantum-resistant signature drafts by the end of January, per Nasdaq.com.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -62,14 +62,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "The Company Chronicle, Investing.com, Bitcoin Magazine, Nasdaq.com"
+  "sources": "Yahoo Finance, CoinDesk, Bloomberg, Nasdaq.com, Bitcoin Magazine"
  },
  {
   "id": "cuba-strike",
   "title": "US weighs strikes on Cuba, per NYT and WSJ",
   "since": "2026-12-22T00:00:00Z",
   "since_label": "Tue 22 Dec 00:00 UTC, before the New York Times report on strike planning",
-  "status": "The New York Times reports the US is stepping up planning for possible military or covert strikes on Cuba, and the Wall Street Journal and CNN report on similar options. The Times says Trump has made no final decision, and the Pentagon calls its troop moves routine. Still open is whether he orders action, which Kursiv reports he expects to decide within weeks.",
+  "status": "CNBC reports the Wall Street Journal said Trump is weighing options that include targeting senior Cuban leaders or military defenses, and NBC News reports he said on Christmas Eve he would decide in the next couple of weeks. Lawmakers of both parties urge congressional approval, per NBC News, and Open magazine says there was no public evidence as of Sunday that he has ordered a strike; still open is whether he does.",
   "why": "A US strike on Cuba would add a second military front to the Gulf conflict, which can weigh on risk appetite across the Nasdaq and BTC.",
   "asset": "",
   "asset_label": "",
@@ -87,6 +87,6 @@
   },
   "next_date": "2026-12-31",
   "next_label": "Close of Polymarket's US strike on Cuba by 31 December market",
-  "sources": "New York Times, Wall Street Journal, CNN, Seoul Economic Daily"
+  "sources": "CNBC, NBC News, Wall Street Journal, New York Times, Yahoo News"
  }
 ]
