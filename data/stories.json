@@ -4,47 +4,42 @@
   "title": "US strikes Havana shipyard, Trump says more possible",
   "since": "2026-12-22T00:00:00Z",
   "since_label": "Tue 22 Dec 00:00 UTC, before the New York Times report on strike planning",
-  "status": "CNBC reports Trump said on Monday the US launched a precision strike on Cuba's drone and missile program, and Yahoo Finance reports all three major indexes fell in early trading while bitcoin fell nearly 3%, edging closer to $48,000. NBC News reports Cuba severed diplomatic ties with the US; still open is whether more strikes follow, since NBC News says Trump suggested more were possible while Eurasia Business News says he told the Wall Street Journal he did not expect further strikes.",
+  "status": "CBS News reports stocks dipped on Monday with the Nasdaq Composite down 0.4%, as investors bet the conflict would be contained. Still open is whether more strikes follow: NBC News reports Trump suggested more were possible, while Al Jazeera says he told the Wall Street Journal he did not expect further attacks but later said the US was not finished.",
   "why": "A US strike on Cuba adds a second military front to the Gulf conflict, which can weigh on risk appetite across the Nasdaq and BTC.",
   "asset": "",
   "asset_label": "",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "odds": {
-   "slug": "us-strike-on-cuba-by",
-   "pick": "December 31",
-   "label": "US strike on Cuba by 31 Dec"
-  },
-  "odds2": {
    "slug": "will-the-us-invade-cuba-in-2026",
    "pick": "",
    "label": "US invades Cuba in 2026"
   },
   "next_date": "2026-12-31",
-  "next_label": "Close of Polymarket's US strike on Cuba by 31 December market",
-  "sources": "CNBC, NBC News, Yahoo Finance, Eurasia Business News"
+  "next_label": "Close of Polymarket's US invades Cuba in 2026 market",
+  "sources": "CBS News, NBC News, Al Jazeera, Washington Times"
  },
  {
   "id": "nvda-huang",
   "title": "Nvidia scandal: chip export bill to become law",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "Benzinga reports Trump said on Sunday he will not sign the chip export legislation but will let it become law, reversing his earlier stance, and Yahoo Finance reports Nvidia lost roughly $75 billion in market value on Monday. Still open is how China responds, after its Ministry of Commerce called the bill egregious and threatened retaliation, per Yahoo News, and how the law plays out once it takes effect on 1 January, which CBC says bans sales of Nvidia's more advanced Blackwell chips to China.",
+  "status": "CNBC reports Trump refused to sign the chip export bill, which still becomes law on 1 January, and the bill bans sales of Nvidia's more advanced Blackwell chips to Beijing; Coinpaper shows Nvidia down 1.9% on Monday. Still open is how China responds, since FinScans reports Beijing is reportedly weighing tighter rare-earth export restrictions, and how hard the law is enforced, which CNBC says experts called uncertain.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
   "bench": "xyz:XYZ100",
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-01",
-  "next_label": "Chip export law takes effect without Trump's signature, per CBC",
-  "sources": "Benzinga, CBC, Yahoo Finance, Yahoo News"
+  "next_label": "Chip export law takes effect without Trump's signature, per CNBC",
+  "sources": "CNBC, IBTimes, Coinpaper, FinScans"
  },
  {
   "id": "anthropic-ipo",
   "title": "Anthropic IPO, the largest AI listing",
   "since": "2026-11-10T14:00:00Z",
   "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "24/7 Wall St. reports Anthropic closed at a record $157.05 on Christmas Eve, and The Motley Fool's quote page shows shares about 0.8% lower in Monday trading. Still open is how the stock trades once up to 303 million shares become eligible for sale on 5 January, per The Inference.",
+  "status": "FinanceFeeds reports Anthropic closed Monday at $154.16, down 1.84% from the record $157.05 close set on 24 December, and rose about 1% premarket Tuesday. Still open is how the stock trades when up to 303 million shares become eligible for sale on 5 January, per The Inference.",
   "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
   "asset": "xyz:ANT",
   "asset_label": "Anthropic pre-IPO perp",
@@ -52,14 +47,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-05",
   "next_label": "Next lockup release, up to 303 million shares, per The Inference and Stocktwits",
-  "sources": "24/7 Wall St., The Motley Fool, The Inference, Stocktwits"
+  "sources": "FinanceFeeds, 24/7 Wall St., The Inference, Stocktwits"
  },
  {
   "id": "iran-gulf",
   "title": "Iran and US trade strikes in the Gulf",
   "since": "2026-11-12T00:00:00Z",
   "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Investing.com reports Brent fell 0.9% to $89.98 early Monday, as Iran's foreign minister said, per state-run Nour News, that no serious negotiating process is underway and the strait stays shut until Tehran's demands are met. Rio Times says Iran's army claims 11 tankers hit mines near the strait in two days, which is unconfirmed; still open is whether direct talks start, since Garowe Online reports a US offer of direct talks and says Iran has rejected the idea that formal negotiations are under way.",
+  "status": "CNBC reports Brent rose 0.9% to $90.95 early Tuesday as attacks on Hormuz shipping kept Gulf supply risk in focus, and Garowe Online says UKMTO reported two tankers hit on Monday near Oman. Still open is whether talks start, since TokenPost reports Iran will not negotiate until Washington lifts its naval blockade and oil sanctions.",
   "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
   "asset": "xyz:BRENTOIL",
   "asset_label": "Brent crude",
@@ -72,14 +67,14 @@
   },
   "next_date": "2026-12-31",
   "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "Investing.com, Rio Times, Garowe Online"
+  "sources": "CNBC, Garowe Online, TokenPost"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "crypto.news reports bitcoin traded at $47,915 on Monday, down 3.27% over 24 hours, after a weekend recovery toward $50,000, and Bitcoin Magazine reported it cleared $48,000 last Tuesday as traders pointed to Anthropic's notes on quantum-proofing Bitcoin. Still open is whether Bitcoin developers deliver quantum-resistant signature drafts by the end of January, per Nasdaq.com.",
+  "status": "Fortune reports bitcoin at $48,206 at 8:30 a.m. Eastern on Tuesday, and CoinGlass shows a 24-hour range of $47,616 to $49,300 with its fear and greed index at 11, extreme fear. Still open is whether developers deliver quantum-resistant signature drafts, which Nasdaq.com says they aim to publish by the end of January.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -87,6 +82,6 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "crypto.news, Bitcoin Magazine, Nasdaq.com"
+  "sources": "Fortune, CoinGlass, Nasdaq.com"
  }
 ]
