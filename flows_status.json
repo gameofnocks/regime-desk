@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-31T02:21:31Z",
+ "ran_at": "2026-12-31T10:28:39Z",
  "pegged_skipped": [
   "U",
   "RWUSD"
  ],
  "coins": 100,
- "last_hour": "2026-12-31T01:00:00Z",
+ "last_hour": "2026-12-31T09:00:00Z",
  "history_hours": 999,
  "chains": 8,
  "stable_readings_kept": 30
