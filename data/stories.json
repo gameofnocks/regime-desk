@@ -1,10 +1,30 @@
 [
  {
+  "id": "iran-gulf",
+  "title": "Iran and US trade strikes in the Gulf",
+  "since": "2026-11-12T00:00:00Z",
+  "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
+  "status": "Anadolu Agency reports Brent rose 5.4% to $88.85 on Thursday after Iran's navy said seven tankers hit mines in Hormuz and reports said Trump is weighing new strikes, and CNN reports Iran's foreign minister said its military is ready. Still open is whether Trump orders strikes, with Israel's security cabinet due to meet on Thursday per CNN, and whether talks start, since CNN says negotiations have produced no breakthrough.",
+  "why": "Oil feeds straight into inflation and Fed hike expectations, which weigh on the Nasdaq and on crypto.",
+  "asset": "xyz:BRENTOIL",
+  "asset_label": "Brent crude",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "odds": {
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "pick": "December 31",
+   "label": "Blockade ends by 31 Dec"
+  },
+  "next_date": "2026-12-31",
+  "next_label": "Israeli security cabinet meets on a possible US decision on Iran, per CNN",
+  "sources": "Anadolu Agency, CNN, Investing.com"
+ },
+ {
   "id": "cuba-strike",
   "title": "US strikes Havana shipyard, Trump says more possible",
   "since": "2026-12-22T00:00:00Z",
   "since_label": "Tue 22 Dec 00:00 UTC, before the New York Times report on strike planning",
-  "status": "ABC News reports Trump said Rubio has delivered US terms to Cuba, CBC reports Cuba severed diplomatic ties, and NBC News reports Trump called the first phase of strikes not the end. Still open is whether more strikes follow and whether Havana accepts the terms; Yahoo Finance shows the Nasdaq Composite closed down 0.6% on Tuesday.",
+  "status": "NBC News reports Trump said Phase 1 of the strikes is not the end, while a US official told it no further strikes are planned unless Cuba retaliates, and CNN reports a Cuban diplomat says no negotiations are taking place. Still open is whether Cuba retaliates or the US strikes again; Nasdaq.com reports the Nasdaq Composite closed down 0.8% on Wednesday.",
   "why": "A US strike on Cuba adds a second military front to the Gulf conflict, which can weigh on risk appetite across the Nasdaq and BTC.",
   "asset": "",
   "asset_label": "",
@@ -17,14 +37,29 @@
   },
   "next_date": "2026-12-31",
   "next_label": "Close of Polymarket's US invades Cuba in 2026 market",
-  "sources": "ABC News, CBC, NBC News, Yahoo Finance"
+  "sources": "NBC News, CNN, ABC News, Nasdaq.com"
+ },
+ {
+  "id": "anthropic-ipo",
+  "title": "Anthropic IPO, the largest AI listing",
+  "since": "2026-11-10T14:00:00Z",
+  "since_label": "Tue 10 Nov, when the price range was set",
+  "status": "Yahoo Finance shows Anthropic closed Wednesday at $153.37, up 2.0%, and TechFlow reports that items involving SpaceX and Anthropic heightened concern about returns on AI investment. Still open is how the stock trades when up to 303 million shares become eligible for sale on 5 January, per The Inference.",
+  "why": "A raise this size absorbs cash that would otherwise chase other risk, and its price reprices every AI name.",
+  "asset": "xyz:ANT",
+  "asset_label": "Anthropic pre-IPO perp",
+  "bench": "xyz:XYZ100",
+  "bench_label": "Nasdaq 100",
+  "next_date": "2027-01-05",
+  "next_label": "Next lockup release, up to 303 million shares, per The Inference",
+  "sources": "Yahoo Finance, TechFlow, The Inference"
  },
  {
   "id": "nvda-huang",
   "title": "Nvidia scandal: chip export bill to become law",
   "since": "2026-11-06T21:00:00Z",
   "since_label": "Fri 6 Nov close, the last price before the weekend reports",
-  "status": "How2Shout, citing Fortune and the Associated Press, reports the chip export law takes effect on 1 January without Trump's signature and writes the block on Blackwell sales to Chinese buyers into law; TechTimes says Nvidia was little changed. Still open is China's response, since Fortune cites Reuters that Beijing is weighing broader rare-earth export restrictions, and how the tool and cloud rules are written, which TECHi says are due by 1 June.",
+  "status": "NPR reports the new law bans exports of the most advanced AI chips to China and requires chip location tracking, and TechFlow reports Nvidia fell 2.46% on Wednesday. Still open is China's response, since Fortune cites Reuters that Beijing is weighing broader rare-earth export restrictions, and how the tool and cloud rules are written, which TECHi says are due by 1 June.",
   "why": "Nvidia is the anchor of the AI trade and one of the heaviest weights in the Nasdaq, which alts follow.",
   "asset": "xyz:NVDA",
   "asset_label": "Nvidia",
@@ -32,49 +67,14 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-01",
   "next_label": "Chip export law takes effect without Trump's signature; TECHi counts 2 January",
-  "sources": "How2Shout, TechTimes, TECHi, Quartz"
- },
- {
-  "id": "anthropic-ipo",
-  "title": "Anthropic IPO, the largest AI listing",
-  "since": "2026-11-10T14:00:00Z",
-  "since_label": "Tue 10 Nov, when the price range was set",
-  "status": "Yahoo Finance shows Anthropic closed Tuesday at $150.34, down 2.5%, and Stocktwits ties the drop to backlash over a hidden device-scanning module in the Claude Desktop app. Still open is how the stock trades when up to 303 million shares become eligible for sale on 5 January, per The Inference.",
-  "why": "A raise this size absorbs cash that would otherwise chase other risk, and its first-day close reprices every AI name.",
-  "asset": "xyz:ANT",
-  "asset_label": "Anthropic pre-IPO perp",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "next_date": "2027-01-05",
-  "next_label": "Next lockup release, up to 303 million shares, per The Inference and Stocktwits",
-  "sources": "Yahoo Finance, Stocktwits, StreetInsider, The Inference"
- },
- {
-  "id": "iran-gulf",
-  "title": "Iran and US trade strikes in the Gulf",
-  "since": "2026-11-12T00:00:00Z",
-  "since_label": "Thu 12 Nov 00:00 UTC, before Iran reported the Sirik strike",
-  "status": "Reuters reports Brent settled 0.87% lower at $89.37 on Tuesday despite fresh Hormuz tanker attacks, and Investing.com has it near $88.90 early Wednesday after a rise in US crude stocks. Still open is whether talks start, since Reuters says Iran will not negotiate until sanctions are lifted and the US naval blockade ends, and Washington's offer of direct talks excluded both.",
-  "why": "CoinDesk cites the Gulf escalation, with the dollar and Fed hike odds, behind the crypto sell-off; oil feeds straight into rate expectations.",
-  "asset": "xyz:BRENTOIL",
-  "asset_label": "Brent crude",
-  "bench": "xyz:XYZ100",
-  "bench_label": "Nasdaq 100",
-  "odds": {
-   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-   "pick": "December 31",
-   "label": "Blockade ends by 31 Dec"
-  },
-  "next_date": "2026-12-31",
-  "next_label": "US officials' end-of-year date for Iran's oil income to run out",
-  "sources": "Reuters, Iran International, Investing.com"
+  "sources": "NPR, TechFlow, Fortune, TECHi, How2Shout"
  },
  {
   "id": "ai-crypto-warning",
   "title": "US says AI findings hit some encryption, BTC falls",
   "since": "2026-12-02T13:00:00Z",
   "since_label": "Wed 2 Dec 13:00 UTC, before the NSA statements",
-  "status": "Yahoo Finance shows bitcoin near $48,900 on Wednesday, inside a range of about $47,700 to $49,000 reported by crypto.news, and Benzinga is running a piece on two technological threats facing Bitcoin in 2027. Still open is whether developers publish quantum-resistant signature drafts, which The Motley Fool says they aim to do by the end of January.",
+  "status": "Coinglass shows bitcoin near $51,069, up 4.8% in 24 hours, and TradingView lists headlines tying the rise to a quantum-resistant upgrade and to developers' stance on quantum security. Still open is whether developers publish quantum-resistant signature drafts, which The Motley Fool says they aim to do by the end of January.",
   "why": "It links AI progress to doubts about the cryptography behind Bitcoin and Ethereum wallets, which hits BTC and alts together.",
   "asset": "BTC",
   "asset_label": "Bitcoin",
@@ -82,6 +82,6 @@
   "bench_label": "Nasdaq 100",
   "next_date": "2027-01-31",
   "next_label": "Bitcoin developers' target for quantum-resistant signature drafts",
-  "sources": "Yahoo Finance, crypto.news, Benzinga, The Motley Fool"
+  "sources": "Coinglass, TradingView, The Motley Fool"
  }
 ]
